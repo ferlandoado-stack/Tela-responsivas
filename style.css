@@ -1,181 +1,240 @@
+
+/* RESET E CONFIGURAÇÕES GERAIS */
+
 * {
-    
-    padding: 0;
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* CABEÇALHO */
+
 .header1 {
-    padding: 25px;
-    border-radius: 3px;
-    background: linear-gradient(rgb(34, 49, 97), rgb(0, 0, 0));
-    text-decoration: none;
+    background: linear-gradient(#223161, #000000);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #00bfff;
+    font-size: 28px;
 }
 
 nav {
     display: flex;
-    justify-content: flex-end;
-    align-items: flex-start;
-    gap: 25px;
-    position: absolute;
-    top: 30px;
-    right: 10px;
-
-}
-
-img {
-    border-radius: 65px;
-    height: auto;
-
-
-}
-
-
-body {
-   background-color: rgba(4, 4, 26, 0.959);
-}
-
-
-div {
-    background-color: linear-gradient(rgba(0, 0, 255, 0.151) , rgba(255, 255, 255, 0.116));
-
-
-    
-}
-
-h1 {
-    text-align: center;
-    color: rgb(255, 255, 255);
-font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
-}
-
-.tec{
-    font-size: clamp(22px, 4vw, 36px);
-    max-width: 100%;
-    line-height: 1.4;
-    text-align: center;
-}
-
-
-
-.ad123 {
-    border-radius: 32px;
-    margin: 65PX;
-}
-
-a{
- text-decoration: none;
-    color: rgb(255, 255, 255);
-    margin: 0 5px;
-    padding: 0;
- 
-}
-
-a:hover{
-text-decoration: none;
-color: rgb(7, 214, 52);
-
-
-transform: scale(1.01);
-
-}
-
-
-
-span {
-
-    color: rgba(255, 255, 255, 0.644);
-    text-align: center;
-   display: block;
-
-}
-
-.div9{
-    background-color: rgba(9, 218, 255, 0.11);
-    margin: 85px;
-    padding: 99px;
-    background: cover;
-
-}
-
-.container{
-   display: flex;
-    flex-direction: row;
-    gap: 5px;
-    justify-content: center;
-    align-items: flex-start;
-}
-
-.div1a, .div1b, .div1c {
-    background-color: rgba(255, 255, 255, 0.123);
-    width: 258px;
-    height: 300px;
-    margin: 5px;
-}
-
-.html{
-    text-align: center;
-    padding: 8px;
-    margin: 2px;
-}
-
-.logo{
-    color:white;
-    text-align: center;
-}
-
-.texto{
-    color: rgba(0, 0, 0, 0.555);
-    padding: 5px;
-}
-
-h2{
-    text-align:center;
-    color:white;
-}
-
-.ferramenta{
-     display: flex;
-    justify-content: center;
-     flex-wrap: wrap;
     align-items: center;
-    border-radius:225px; 
-
-    
-}
-
-.footer-container {
-    text-align: center;
-    padding: 20px;
-    background-color: rgba(255, 255, 255, 0.151);
-    color: white;
-}
-
-.footer-container nav {
-    display: flex;
-    justify-content: center;
     gap: 25px;
 }
 
-.footer-container a {
+nav a {
     color: white;
     text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-/* Contato página de login */
-
-.body2 {
-    background-color: #101820;
-    font-family: Arial, sans-serif;
-    min-height: 120vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 30px;
+nav a:hover {
+    color: #00bfff;
 }
+
+/* BANNER PRINCIPAL */
+
+.hero {
+    text-align: center;
+    padding: 100px 30px;
+    margin: 40px auto;
+    max-width: 1200px;
+    border-radius: 15px;
+
+    background: linear-gradient(
+        rgba(9, 218, 255, 0.18),
+        rgba(0, 0, 0, 0.85)
+    );
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+.hero strong {
+    color: #00bfff;
+}
+
+/* BOTÃO */
+
+.botao {
+    display: inline-block;
+    background-color: #00bfff;
+    color: #0f172a;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #0099cc;
+    transform: scale(1.05);
+}
+
+/* NOTÍCIAS */
+
+.noticias {
+    padding: 40px 30px 70px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.noticias h2 {
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+/* CSS GRID DOS CARDS */
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* CARDS */
+
+.card {
+    background-color: rgba(255, 255, 255, 0.10);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: rgba(0, 191, 255, 0.13);
+}
+
+.card img {
+    width: 170px;
+    height: 150px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+}
+
+.card h3 {
+    color: #00bfff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.card span {
+    display: inline-block;
+    background-color: #00bfff;
+    color: #0f172a;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: rgba(255, 255, 255, 0.10);
+    padding: 25px;
+    text-align: center;
+    color: white;
+}
+
+.footer-container p {
+    margin: 0;
+}
+
+/* PÁGINA DE CONTATO */
+
+.pagina-contato {
+    min-height: 80vh;
+    padding: 50px 20px;
+}
+
+/* TABELA */
+
+.cronograma {
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.cronograma h2 {
+    text-align: center;
+    color: #00bfff;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1c2935;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #34414d;
+}
+
+th {
+    background-color: #00bfff;
+    color: #101820;
+}
+
+td {
+    color: white;
+}
+
+tbody tr:hover {
+    background-color: rgba(0, 191, 255, 0.12);
+}
+
+/* FORMULÁRIO */
 
 .contato-container {
     width: 100%;
     max-width: 500px;
+    margin: 0 auto;
     background-color: #1c2935;
     padding: 35px;
     border-radius: 15px;
@@ -186,14 +245,14 @@ h2{
 .design-contato {
     text-align: center;
     color: #00bfff;
-    font-size: 28px;
+    font-size: 26px;
     margin-bottom: 10px;
 }
 
 .descricao-contato {
     text-align: center;
     color: #b8c2cc;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
 }
 
 .contato-container form {
@@ -207,30 +266,22 @@ h2{
     font-weight: bold;
 }
 
-.contato-container input,
-.contato-container textarea {
+.contato-container input {
     width: 100%;
     padding: 13px;
     background-color: #101820;
     border: 1px solid #34414d;
     border-radius: 8px;
     color: white;
-    outline: none;
     font-size: 14px;
 }
 
-.contato-container input:focus,
-.contato-container textarea:focus {
+.contato-container input:focus {
     border-color: #00bfff;
+    outline: none;
 }
 
-.contato-container textarea {
-    height: 130px;
-    resize: vertical;
-}
-
-.contato-container input::placeholder,
-.contato-container textarea::placeholder {
+.contato-container input::placeholder {
     color: #8996a3;
 }
 
@@ -248,4 +299,92 @@ h2{
 
 .contato-container button:hover {
     background-color: #0099cc;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    /* Cabeçalho empilhado */
+    .header1 {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    /* Banner */
+    .hero {
+        padding: 55px 20px;
+        margin: 20px 12px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    /* Notícias */
+    .noticias {
+        padding: 25px 15px 45px;
+    }
+
+    .noticias h2 {
+        font-size: 25px;
+    }
+
+    .container {
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(260px, 1fr)
+        );
+    }
+
+    /* Tabela */
+    .cronograma {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 450px;
+    }
+
+    /* Formulário */
+    .contato-container {
+        padding: 25px 20px;
+    }
+
+    .design-contato {
+        font-size: 22px;
+    }
+
+    /* Rodapé */
+    footer {
+        padding: 20px 10px;
+    }
+}
+
+/* TELAS MUITO PEQUENAS */
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .botao {
+        padding: 10px 18px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
 }

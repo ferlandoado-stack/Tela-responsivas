@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
@@ -9,99 +10,107 @@
 </head>
 
 <body>
+
+    <!-- Cabeçalho -->
     <header class="header1">
-        <img src="https://airtype-cdn.nyc3.digitaloceanspaces.com/airtype/images/projects/TN-logo.png" alt="logo"
-            width="75px">
+        <h2 class="logo">TechNews</h2>
 
-        <nav> <a href="contato.html"> Contato </a>
-            <a href="index.html"> Inicio & catálogo </a>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="contato.html">Assinar Newsletter</a>
         </nav>
-
     </header>
-    <br> <br>
 
-    <div>
+    <main>
 
-        <div class="div9">
-            <h1> TechNews </h1>
-            <br>
-            <b class="tec"> O FUTURO COMEÇA COM CÓDIGO!</b>
-            <br> <br>
-            <span> Fique por dentro do universo da tecnologia, programação e inovação. Descubra novidades,<br>
-                tendências, linguagens de programação e tudo o que está transformando o mundo digital. </span>
+        <!-- Banner principal -->
+        <section class="hero">
 
-            <br>
+            <h1>O Futuro do Desenvolvimento Web</h1>
 
+            <p>
+                Fique por dentro do universo da tecnologia, programação e inovação.
+                Nosso portal apresenta as <strong>últimas novidades</strong>,
+                tendências e ferramentas que estão transformando o mundo digital.
+            </p>
 
-        </div>
+            <a href="contato.html" class="botao">Assinar Newsletter</a>
 
+        </section>
 
-        <br> <br>
+        <!-- Grade de notícias -->
+        <section class="noticias">
 
+            <h2>Últimas Artigos</h2>
 
-    </div>
-    <div class="ferramenta">
-        <h2> As ferramentas </h2>
-        <br> <br>
-    </div>
+            <div class="container">
 
-    <br> <br>
-    <div class="container">
+                <!-- Card HTML -->
+                <article class="card">
 
-        <div class="div1a">
-            <div class="html"> <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeu_CoWIRkn6SPyDNuQZHhraareloVupZMcZyEe5HbFghrGXQVnY3zgZU&s=10"
-                    alt="imagem do logo de css" width="170px"> </div>
-            <b>
-                <h3 class="logo"> Logo da HTML </h3>
-            </b>
-            <br>
-            <p class="texto"> É a linguagem utilizada para estruturar páginas web, criando textos, imagens, links e
-                elementos</p>
-        </div>
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeu_CoWIRkn6SPyDNuQZHhraareloVupZMcZyEe5HbFghrGXQVnY3zgZU&s=10"
+                        alt="Logo da linguagem HTML">
 
-        <div class="div1b">
-            <div class="html"> <img
-                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2btRhucrIXwa3_kevrrjoqqgIvjNcWyO7c36djCUd_A&s=10"
-                    alt="logo do css" width="160px"> </div>
-            <b>
-                <h3 class="logo"> Logo do CSS</h3>
-            </b>
-            <br>
-            <p class="texto">Responsável pela aparência e estilização dos sites, enquanto o React é uma biblioteca
-                JavaScript</p>
-        </div>
+                    <h3>HTML: A estrutura da Web</h3>
 
-        <div class="div1c">
-            <div class="html"> <img src="https://miro.medium.com/1*NJSv6DGoKTloI8d8im98zg.png" alt="logo do react"
-                    width="240px"> </div>
-            <b>
-                <h3 class="logo"> Logo do React </h3>
-            </b>
-            <br>
-            <p class="texto">É uma biblioteca JavaScript usada para criar interfaces interativas, dinâmicas e modernas
-                para sites e aplicações.</p>
+                    <p>
+                        HTML é a linguagem utilizada para estruturar páginas web,
+                        criando textos, imagens, links e outros elementos.
+                    </p>
 
+                    <span>Desenvolvimento Web</span>
 
-        </div>
-    </div>
+                </article>
 
-    </div>
-    <br> <br>
+                <!-- Card CSS -->
+                <article class="card">
 
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2btRhucrIXwa3_kevrrjoqqgIvjNcWyO7c36djCUd_A&s=10"
+                        alt="Logo da linguagem CSS">
+
+                    <h3>CSS: Estilizando páginas</h3>
+
+                    <p>
+                        CSS é responsável pela aparência e estilização dos sites,
+                        permitindo criar layouts modernos e responsivos.
+                    </p>
+
+                    <span>Design e Estilização</span>
+
+                </article>
+
+                <!-- Card React -->
+                <article class="card">
+
+                    <img
+                        src="https://miro.medium.com/1*NJSv6DGoKTloI8d8im98zg.png"
+                        alt="Logo da biblioteca React">
+
+                    <h3>React: Interfaces modernas</h3>
+
+                    <p>
+                        React é uma biblioteca JavaScript usada para criar
+                        interfaces interativas, dinâmicas e modernas.
+                    </p>
+
+                    <span>JavaScript</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
     <footer>
         <div class="footer-container">
-
-            <h2>TechNews</h2>
-
-            <p>As últimas notícias do mundo da tecnologia.</p>
-
-
-
-            <p>&copy; 2026 TechNews - Todos os direitos reservados.</p>
-
+            <p>© 2026 TechNews - Todos os direitos reservados</p>
         </div>
     </footer>
-</body>
 
+</body>
 </html>
