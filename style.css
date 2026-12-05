@@ -4,7 +4,7 @@
     margin: 0;
 }
 
-header {
+.header1 {
     padding: 25px;
     border-radius: 3px;
     background: linear-gradient(rgb(34, 49, 97), rgb(0, 0, 0));
@@ -49,12 +49,13 @@ font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Ox
 }
 
 .tec{
+    font-size: clamp(22px, 4vw, 36px);
+    max-width: 100%;
+    line-height: 1.4;
     text-align: center;
-    color:white;
-    font-size:x-large;
-    margin: 375px;
-
 }
+
+
 
 .ad123 {
     border-radius: 32px;
@@ -125,4 +126,126 @@ span {
 .texto{
     color: rgba(0, 0, 0, 0.555);
     padding: 5px;
+}
+
+h2{
+    text-align:center;
+    color:white;
+}
+
+.ferramenta{
+     display: flex;
+    justify-content: center;
+     flex-wrap: wrap;
+    align-items: center;
+    border-radius:225px; 
+
+    
+}
+
+.footer-container {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.151);
+    color: white;
+}
+
+.footer-container nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.footer-container a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Contato página de login */
+
+.body2 {
+    background-color: #101820;
+    font-family: Arial, sans-serif;
+    min-height: 120vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.contato-container {
+    width: 100%;
+    max-width: 500px;
+    background-color: #1c2935;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
+    color: white;
+}
+
+.design-contato {
+    text-align: center;
+    color: #00bfff;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.descricao-contato {
+    text-align: center;
+    color: #b8c2cc;
+    margin-bottom: 30px;
+}
+
+.contato-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contato-container label {
+    color: white;
+    font-weight: bold;
+}
+
+.contato-container input,
+.contato-container textarea {
+    width: 100%;
+    padding: 13px;
+    background-color: #101820;
+    border: 1px solid #34414d;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.contato-container input:focus,
+.contato-container textarea:focus {
+    border-color: #00bfff;
+}
+
+.contato-container textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.contato-container input::placeholder,
+.contato-container textarea::placeholder {
+    color: #8996a3;
+}
+
+.contato-container button {
+    padding: 13px;
+    background-color: #00bfff;
+    color: #101820;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.contato-container button:hover {
+    background-color: #0099cc;
 }
